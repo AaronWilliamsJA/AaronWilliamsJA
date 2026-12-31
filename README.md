@@ -7,7 +7,7 @@
 [![Website](https://img.shields.io/badge/Website-aaronwilliams.in-0d1117?style=flat-square&logo=googlechrome&logoColor=FF4B4B)](https://www.aaronwilliams.in)
 [![Studio](https://img.shields.io/badge/Studio-buildrightstudios.com-0d1117?style=flat-square&logo=googlechrome&logoColor=FF4B4B)](https://buildrightstudios.com)
 [![Email](https://img.shields.io/badge/Email-aaronwilliams.ja%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=FF4B4B)](mailto:aaronwilliams.ja@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aaron%20Williams%20JA-0d1117?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaron-williams-ja-125a10331/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aaron%20Williams%20JA-0d1117?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaronwilliamsja/)
 
 </div>
 
