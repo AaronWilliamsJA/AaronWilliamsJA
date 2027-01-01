@@ -1,8 +1,6 @@
 <div align="center">
   <a href="https://www.aaronwilliams.in">
     <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/map-mobile-dark.svg">
-      <source media="(max-width: 600px)" srcset="./assets/map-mobile-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="./assets/map-wide-dark.svg">
       <img width="100%" src="./assets/map-wide-light.svg" alt="Aaron Williams JA, founder and lead developer at Build Right Studios. A city map with a GPS route through game servers, Madura Scripts, Discord bots, and web and desktop apps.">
     </picture>
